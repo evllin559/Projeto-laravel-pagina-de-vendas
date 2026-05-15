@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. João Silva - Advogado Especialista</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .floating { animation: float 6s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 overflow-x-hidden">
+
+    <!-- Hero Section -->
+    <section class="gradient-bg min-h-screen flex items-center justify-center text-white px-4 relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/20"></div>
+        <div class="container mx-auto text-center relative z-10 max-w-4xl px-6">
+            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6 leading-tight">
+                Defenda Seus Direitos<br>
+                <span class="text-yellow-300">Com Excelência</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 font-light max-w-2xl mx-auto leading-relaxed">
+                Advogado especializado em Direito Civil, Trabalhista e Penal. Mais de 15 anos de experiência garantindo justiça para você.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+                <a href="#contato" class="bg-yellow-400 text-gray-900 px-12 py-4 rounded-full font-semibold text-lg hover:bg-yellow-300 transition-all duration-300 transform hover:scale-105 shadow-2xl">
+                    <i class="fas fa-phone mr-2"></i>Agende Consulta Gratuita
+                </a>
+                <a href="#servicos" class="border-2 border-white text-white px-12 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-gray-900 transition-all duration-300">
+                    Nossos Serviços
+                </a>
+            </div>
+            <div class="flex justify-center space-x-6 text-sm opacity-90">
+                <div><i class="fas fa-award mr-1"></i> +500 Casos Vencidos</div>
+                <div><i class="fas fa-users mr-1"></i> 98% Satisfação</div>
+                <div><i class="fas fa-clock mr-1"></i> Atendimento 24h</div>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-center">
+            <a href="#sobre" class="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center text-white hover:bg-white/40 transition-all duration-300">
+                <i class="fas fa-chevron-down animate-bounce"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-24 px-4 bg-white">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-gray-800 mb-4">Sobre Dr. João Silva</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Advogado com dedicação total à sua causa.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="floating">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Dr. João Silva" class="rounded-3xl shadow-2xl w-full h-auto max-h-96 object-cover">
+                </div>
+                <div>
+                    <h3 class="text-3xl font-serif font-bold text-gray-800 mb-6">Experiência e Confiança</h3>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Com mais de 15 anos de atuação, sou especialista em resolver os casos mais complexos com ética e eficiência. Minha abordagem personalizada garante que cada cliente receba o melhor atendimento jurídico possível.
+                    </p>
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="text-center p-6 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl">
+                            <i class="fas fa-graduation-cap text-3xl text-blue-500 mb-3"></i>
+                            <h4 class="font-semibold mb-2">Formação Superior</h4>
+                            <p class="text-sm text-gray-600">OAB/SP Ativo</p>
+                        </div>
+                        <div class="text-center p-6 bg-gradient-to-r from-green-50 to-emerald-50 rounded-2xl">
+                            <i class="fas fa-gavel text-3xl text-green-500 mb-3"></i>
+                            <h4 class="font-semibold mb-2">Especialidades</h4>
+                            <p class="text-sm text-gray-600">Civil • Penal • Trabalhista</p>
+                        </div>
+                    </div>
+                    <a href="#contato" class="block w-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-4 px-8 rounded-2xl font-semibold text-center hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-xl">
+                        Fale Comigo Agora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="py-24 px-4 bg-gray-50">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-gray-800 mb-4">Áreas de Atuação</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Atendimento completo em diversas áreas do Direito.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group bg-white rounded-3xl p-10 shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 hover:scale-105">
+                    <div class="w-20 h-20 bg-gradient-to-r from-red-400 to-pink-500 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform duration-500">
+                        <i class="fas fa-balance-scale text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800 text-center">Direito Civil</h3>
+                    <ul class="space-y-2 text-gray-600 text-center">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Contratos e Responsabilidade</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Família e Sucessões</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Indenizações</li>
+                    </ul>
+                </div>
+                <div class="group bg-white rounded-3xl p-10 shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 hover:scale-105">
+                    <div class="w-20 h-20 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform duration-500">
+                        <i class="fas fa-briefcase text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800 text-center">Direito Trabalhista</h3>
+                    <ul class="space-y-2 text-gray-600 text-center">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Demissões Injustas</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Reclamações Trabalhistas</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Horas Extras</li>
+                    </ul>
+                </div>
+                <div class="group bg-white rounded-3xl p-10 shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 hover:scale-105">
+                    <div class="w-20 h-20 bg-gradient-to-r from-purple-400 to-violet-500 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform duration-500">
+                        <i class="fas fa-gavel text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-800 text-center">Direito Penal</h3>
+                    <ul class="space-y-2 text-gray-600 text-center">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Defesa Criminal</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Habeas Corpus</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Recursos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section class="py-24 px-4 bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 text-white">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold mb-4 mb-16">O Que Dizem Nossos Clientes</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white/10 backdrop-blur-xl rounded-3xl p-10 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center justify-center mb-6">
+                        <div class="w-20 h-20 bg-yellow-400 rounded-full flex items-center justify-center text-2xl font-bold text-gray-900 mr-4">RS</div>
+                        <div>
+                            <p class="font-semibold text-xl">Roberto Silva</p>
+                            <p class="text-yellow-300">Empresário</p>
+                        </div>
+                    </div>
+                    <p class="text-xl italic mb-6">"Profissional exemplar! Resolvi meu caso trabalhista em tempo recorde."</p>
+                    <div class="flex justify-center space-x-1 text-2xl">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-xl rounded-3xl p-10 border border-white/20 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center justify-center mb-6">
+                        <div class="w-20 h-20 bg-yellow-400 rounded-full flex items-center justify-center text-2xl font-bold text-gray-900 mr-4">AM</div>
+                        <div>
+                            <p class="font-semibold text-xl">Ana Maria</p>
+                            <p class="text-yellow-300">Empresária</p>
+                        </div>
+                    </div>
+                    <p class="text-xl italic mb-6">"Atendimento humanizado e resultado surpreendente no divórcio."</p>
+                    <div class="flex justify-center space-x-1 text-2xl">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="py-24 px-4 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold text-gray-800 mb-4">Entre em Contato</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Primeira consulta gratuita. Vamos conversar sobre sua causa.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <div class="space-y-6 mb-12">
+                        <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-2xl hover:bg-gradient-to-r hover:from-blue-50 hover:to-indigo-50 transition-all duration-300">
+                            <div class="w-12 h-12 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-xl flex items-center justify-center text-white text-xl flex-shrink-0">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">Telefone</h4>
+                                <p class="text-gray-700">(11) 99999-9999</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-2xl hover:bg-gradient-to-r hover:from-green-50 hover:to-emerald-50 transition-all duration-300">
+                            <div class="w-12 h-12 bg-gradient-to-r from-green-600 to-emerald-600 rounded-xl flex items-center justify-center text-white text-xl flex-shrink-0">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">Email</h4>
+                                <p class="text-gray-700">contato@joaosilva.adv.br</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-2xl hover:bg-gradient-to-r hover:from-purple-50 hover:to-violet-50 transition-all duration-300">
+                            <div class="w-12 h-12 bg-gradient-to-r from-purple-600 to-violet-600 rounded-xl flex items-center justify-center text-white text-xl flex-shrink-0">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">Endereço</h4>
+                                <p class="text-gray-700">Av. Paulista, 1000 - São Paulo, SP</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm" class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Nome Completo</label>
+                        <input type="text" required class="w-full px-5 py-4 border border-gray-300 rounded-2xl focus:outline-none focus:ring-4 focus:ring-blue-500 focus:border-transparent transition-all duration-300 shadow-sm" placeholder="Seu nome aqui">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Email</label>
+                        <input type="email" required class="w-full px-5 py-4 border border-gray-300 rounded-2xl focus:outline-none focus:ring-4 focus:ring-blue-500 focus:border-transparent transition-all duration-300 shadow-sm" placeholder="seu@email.com">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Telefone</label>
+                        <input type="tel" required class="w-full px-5 py-4 border border-gray-300 rounded-2xl focus:outline-none focus:ring-4 focus:ring-blue-500 focus:border-transparent transition-all duration-300 shadow-sm" placeholder="(11) 99999-9999">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Mensagem</label>
+                        <textarea rows="5" required class="w-full px-5 py-4 border border-gray-300 rounded-2xl focus:outline-none focus:ring-4 focus:ring-blue-500 focus:border-transparent transition-all duration-300 shadow-sm resize-vertical" placeholder="Descreva sua situação..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-6 px-8 rounded-2xl font-semibold text-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 shadow-2xl hover:shadow-3xl transform hover:-translate-y-1">
+                        <i class="fas fa-paper-plane mr-3"></i>Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="container mx-auto max-w-6xl text-center">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
+                <div class="font-serif text-2xl font-bold">Dr. João Silva</div>
+                <div class="space-x-6">
+                    <a href="#" class="hover:text-yellow-400 transition-colors"><i class="fab fa-whatsapp text-2xl"></i></a>
+                    <a href="#" class="hover:text-yellow-400 transition-colors"><i class="fab fa-linkedin text-2xl"></i></a>
+                    <a href="#" class="hover:text-yellow-400 transition-colors"><i class="fab fa-instagram text-2xl"></i></a>
+                </div>
+                <p>&copy; 2024 Dr. João Silva - Advogado. Todos os direitos reservados. OAB/SP 123456</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Simulate form submission
+            alert('Mensagem enviada com sucesso! Entrarei em contato em breve.');
+            this.reset();
+        });
+
+        // Navbar scroll effect (if navbar was added)
+        window.addEventListener('scroll', () => {
+            const hero = document.querySelector('.gradient-bg');
+            if (window.scrollY > hero.offsetHeight) {
+                // Add navbar shadow if exists
+            }
+        });
+    </script>
+
+</body>
+</html>
